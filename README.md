@@ -4,9 +4,6 @@ A desktop app for turning text or URLs into scannable QR codes, built with
 [customtkinter](https://github.com/TomSchimansky/CustomTkinter) for a modern
 dark-themed GUI.
 
-![Python](https://img.shields.io/badge/python-3.11%2B-blue)
-![Platform](https://img.shields.io/badge/platform-Windows-lightgrey)
-
 ## Features
 
 - **Text or URL input** — encode anything that fits in a QR code
